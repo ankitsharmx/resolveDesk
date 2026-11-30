@@ -1,7 +1,0 @@
-Why do we need AsyncOpenAI?
-
-Because Semantic Kernel's OpenAI connector accepts an asynchronous client. We configure that client with Groq's API URL and pass it into Semantic Kernel.
-
-Why do we need Kernel?
-
-It is the foundation we'll use to register Python tools as plugins and invoke agent functions.
