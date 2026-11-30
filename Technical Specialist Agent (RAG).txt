@@ -1,0 +1,10 @@
+The agent will:
+- Receive technical support tickets.
+- Search a local knowledge base.
+- Retrieve relevant troubleshooting instructions.
+- Generate a resolution using retrieved information.
+- Draft a customer response.
+
+search_knowledge_base() — retrieves relevant support documentation.
+check_solution_relevance() — checks whether retrieved documentation is relevant to the customer's issue.
+

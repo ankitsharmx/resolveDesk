@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": "KB001",
+    "title": "Application crashes during PDF upload",
+    "keywords": ["crash", "application", "pdf", "upload", "file"],
+    "content": "If the application crashes during PDF upload, check whether the PDF exceeds the 20 MB upload limit. Try uploading a smaller PDF. If the issue continues, clear the application cache and restart the application."
+  },
+  {
+    "id": "KB002",
+    "title": "Application login problems",
+    "keywords": ["login", "password", "authentication", "account"],
+    "content": "If a customer cannot log in, verify their email address, reset their password, and check whether their account is locked."
+  },
+  {
+    "id": "KB003",
+    "title": "Application loading slowly",
+    "keywords": ["slow", "loading", "performance", "network"],
+    "content": "If the application loads slowly, check the internet connection, restart the application, and clear its cache."
+  },
+  {
+    "id": "KB004",
+    "title": "PDF upload fails",
+    "keywords": ["pdf", "upload", "failed", "file", "format"],
+    "content": "If PDF upload fails, verify that the file is a valid PDF and does not exceed the 20 MB limit. Try another PDF to determine whether the issue is file-specific."
+  }
+]

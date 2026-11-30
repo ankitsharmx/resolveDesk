@@ -1,0 +1,4 @@
+Objective: Handle billing tickets and provide resolutions based on company billing policies.
+
+lookup_billing_policy() — retrieves relevant billing rules from our local policy knowledge base.
+verify_transaction() — checks a transaction against sample transaction records.
